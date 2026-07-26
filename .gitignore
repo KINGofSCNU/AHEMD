@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+
+# Research data, checkpoints, and generated outputs
+data/
+checkpoints/
+legacy/
+paper/
+presentation/
+tmp/
+runs/
+outputs/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+*.pdf
+
+# Local audit and workspace-only files
+CODE_AUDIT.md
+ID4874_ Camera-Ready Version.pdf
